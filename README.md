@@ -4,4 +4,5 @@ cd stocks-weightage-calculation
 
 pip install -r requirements.txt
 
-streamlit run app.py
+streamlit run app3.py
+
